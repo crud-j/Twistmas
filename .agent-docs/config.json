@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "documentationRoot": "docs",
+  "documentationReports": "docs/03-development/audits",
+  "templateOutput": "docs",
+  "interactionStyle": "standard",
+  "maxAgeDays": 180,
+  "requireMetadata": false,
+  "timezone": "Asia/Manila",
+  "attribution": "",
+  "agents": [
+    "claude",
+    "codex"
+  ],
+  "layout": {},
+  "templates": {},
+  "requiredDocuments": [
+    "docs/README.md",
+    "docs/01-system/overview.md",
+    "docs/02-project/README.md",
+    "docs/05-operations/README.md"
+  ]
+}
